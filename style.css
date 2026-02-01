@@ -1,0 +1,51 @@
+body {
+    background-color: #fce4ec; /* Light pink background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    overflow: hidden; /* Prevents scrollbars when button moves */
+}
+
+.container {
+    position: relative;
+}
+
+h1 {
+    color: #d81b60;
+    font-size: 3rem;
+    margin: 20px 0;
+}
+
+img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    font-size: 1.5rem;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#yesBtn {
+    background-color: #e91e63;
+    color: white;
+}
+
+#noBtn {
+    background-color: #ffffff;
+    color: #e91e63;
+    position: absolute; /* Allows us to move it anywhere */
+}
