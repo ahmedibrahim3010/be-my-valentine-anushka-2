@@ -49,3 +49,19 @@ button {
     color: #e91e63;
     position: absolute; /* Allows us to move it anywhere */
 }
+/* Mobile Optimization */
+@media only screen and (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+        margin: 10px 0;
+    }
+
+    img {
+        width: 150px;
+    }
+
+    button {
+        font-size: 1.2rem;
+        padding: 8px 15px;
+    }
+}
